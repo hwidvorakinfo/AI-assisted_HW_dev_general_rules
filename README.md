@@ -3,6 +3,9 @@
 Portable rules for KiCad projects that Petr Dvořák and Claude work on together. They apply to every project; anything
 specific to one project belongs in that project's own `CLAUDE.md`. This folder is the only copy to edit.
 
+GitHub: <https://github.com/hwidvorakinfo/AI-assisted_HW_dev_general_rules> (a mirror of this folder; edit here, then
+push).
+
 ## What to read when
 
 | Before you… | Read |
