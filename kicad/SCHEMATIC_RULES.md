@@ -3,7 +3,7 @@
 Canonical, system-wide copy. Applies to every schematic Claude generates or patches, in any project.
 It lives in `Design/# AI/kicad/` (iCloud); `~/.claude/kicad` is a symlink to that folder, so both paths open the same
 files. Portable: copy the whole `# AI` folder to another machine and recreate the symlink (see `# AI/README.md`).
-Numbering follows the order Petr set the rules (#1–#4 2026-11-27, #5–#6 2026-12-11, #7–#9 2026-12-17, #10–#11 2026-12-18).
+Numbering follows the order Petr set the rules (#1–#4 2026-11-27, #5–#6 2026-12-11, #7–#9 2026-12-17, #10–#12 2026-12-18).
 
 ## Rule #1 – field text never across symbols (2026-11-27)
 Reference, Value, Size and any other visible field must not lie over a symbol body, its pin names/numbers,
@@ -99,6 +99,19 @@ strap, frequency, soft-start-option and unused-input ties; the 0R makes the sett
   real value already counts as the configurable element. `(derived)`
 - Memories (DRAM, flash) are not covered: no 0R on their pins by the rule; Petr adds a 0R himself where he wants
   one (Petr, 2026-12-18).
+
+## Rule #12 – connector shield to GND through 1M ‖ 1n0 2 kV (EMC, 2026-12-18)
+A connector shield is never tied straight to GND: it goes to GND through a 1 MΩ resistor in parallel with a 1 nF
+2 kV capacitor (Petr, 2026-12-18).
+- Parts: `!rezistory_1206:1M` (RC1206FR-071ML, C17927) and `!kondenzatory_1206:1n0_2kV` (VPDD202W102K1GV001E,
+  C9196), both 1206.
+- One R ‖ C pair per connector; all shield / shell pins of that connector join into one net between the shield and
+  the pair (Petr's microSD MEM2052 on AM6442_V01 SD.kicad_sch: S1–S4 → 1M ‖ 1n0 → GND). The R discharges static
+  charge, the C gives the shield a low-impedance path for fast transients. `(derived)`
+- The connector's signal ground pins (VSS / GND contacts) stay on GND directly; only the shield / shell goes through
+  the pair. `(derived)`
+- Where a connector maker prescribes its own shield termination (e.g. an RJ45 magjack's chassis / Bob-Smith
+  network), compare with this rule and ask Petr. `(derived)`
 
 ## R/C/L fields (2026-11-16, confirmed 2026-11-20)
 Every resistor, capacitor and inductor shows Reference, Value **and Size** (0.635 mm font). Positions come
