@@ -3,7 +3,7 @@
 Canonical, system-wide copy. Applies to every schematic Claude generates or patches, in any project.
 It lives in `Design/# AI/kicad/` (iCloud); `~/.claude/kicad` is a symlink to that folder, so both paths open the same
 files. Portable: copy the whole `# AI` folder to another machine and recreate the symlink (see `# AI/README.md`).
-Numbering follows the order Petr set the rules (#1–#4 2026-11-27, #5–#6 2026-12-11, #7–#9 2026-12-17).
+Numbering follows the order Petr set the rules (#1–#4 2026-11-27, #5–#6 2026-12-11, #7–#9 2026-12-17, #10–#11 2026-12-18).
 
 ## Rule #1 – field text never across symbols (2026-11-27)
 Reference, Value, Size and any other visible field must not lie over a symbol body, its pin names/numbers,
@@ -79,6 +79,24 @@ Every hierarchical sheet block, wherever it is placed in the schematic:
   `$PROJNAME.kicad_sch` is not a sheet block and keeps the project name (details confirmed by Petr 2026-12-17).
 - Renaming a file of an existing sheet = rename the file and update the Sheetfile field in the parent sheet
   (project closed in KiCad).
+
+## Rule #10 – test points on the important nodes (2026-12-18)
+Every important node of these circuit blocks gets a test point: power supplies, converters, PMICs, ADCs, DACs,
+MCUs/SoCs, and similar blocks (Petr, 2026-12-18) – e.g. rail outputs, enables, power-good, resets, interrupt,
+reference and clock-select pins (examples derived).
+- Part: preferably Petr's `!testpointy:TP_ploska_0.8mm` (pad, `daymoon:TestPoint_D0.8`, no MPN – not fitted).
+- **No test point on high-speed interfaces or signal-integrity-sensitive nodes** (DDR, PCIe/SerDes, USB, RGMII/MDI,
+  OSPI/QSPI data and clock, SD/eMMC data and clock, crystal pins – list derived).
+- The test point sits on a short wire to its node (rule #3). `(derived)`
+
+## Rule #11 – 0R on configuration pins tied to GND or a rail (2026-12-18)
+Every configuration input of power supplies, converters, PMICs, MCUs/SoCs, ADCs and DACs that is tied to GND or to a
+voltage rail goes through a 0R resistor, never straight to the net (Petr, 2026-12-18) – e.g. mode/select, address,
+strap, frequency, soft-start-option and unused-input ties; the 0R makes the setting changeable on the board
+(examples and reason derived).
+- Part: preferably `!rezistory_0402:0R` (C17168) or `!rezistory:0R` (0603, C21189).
+- Pins driven by a signal (GPIO, reset network, divider) are not affected; a pull-up or pull-down resistor of a
+  real value already counts as the configurable element. `(derived)`
 
 ## R/C/L fields (2026-11-16, confirmed 2026-11-20)
 Every resistor, capacitor and inductor shows Reference, Value **and Size** (0.635 mm font). Positions come
