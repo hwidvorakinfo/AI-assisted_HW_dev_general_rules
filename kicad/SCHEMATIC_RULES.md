@@ -97,6 +97,8 @@ strap, frequency, soft-start-option and unused-input ties; the 0R makes the sett
 - Part: preferably `!rezistory_0402:0R` (C17168) or `!rezistory:0R` (0603, C21189).
 - Pins driven by a signal (GPIO, reset network, divider) are not affected; a pull-up or pull-down resistor of a
   real value already counts as the configurable element. `(derived)`
+- Memories (DRAM, flash) are not covered: no 0R on their pins by the rule; Petr adds a 0R himself where he wants
+  one (Petr, 2026-12-18).
 
 ## R/C/L fields (2026-11-16, confirmed 2026-11-20)
 Every resistor, capacitor and inductor shows Reference, Value **and Size** (0.635 mm font). Positions come
