@@ -1,0 +1,41 @@
+# General rules for HW projects
+
+Portable rules for KiCad projects that Petr Dvořák and Claude work on together. They apply to every project; anything
+specific to one project belongs in that project's own `CLAUDE.md`. This folder is the only copy to edit.
+
+## What to read when
+
+| Before you… | Read |
+|---|---|
+| start or resume work on a project | `HYBRID_WORKFLOW.md` |
+| draw, generate or patch a schematic | `kicad/SCHEMATIC_RULES.md` |
+| choose a part, create a symbol or footprint | `PARTS_AND_LIBRARIES.md` |
+| reuse a reference design or someone else's design | `REFERENCE_DESIGNS.md` |
+| order boards or hand data to a customer | Petr's checklist in `~/Documents/Claudespace/AI Chief/🔴 Požadavky na schéma a DPS před výrobou/` (kept there, not copied) |
+
+`kicad/` also holds the scripts that check or fix the schematic rules. Their usage is in `SCHEMATIC_RULES.md`.
+
+## Connect a new project
+
+1. Copy `templates/PROJECT_CLAUDE.md` to the project root as `CLAUDE.md` and fill it in. If the project already has a
+   `CLAUDE.md`, add the missing parts to it instead.
+2. Copy `templates/SESSION_NOTES.md` into the project's documentation folder.
+3. For each block, copy `templates/PLAN_TOPIC.md` as `PLAN_<topic>.md`.
+
+## Add or change a rule
+
+1. Write it into the file it belongs to, with its origin: `(Petr, date)` or `(derived)`.
+2. New schematic rules get the next number in `SCHEMATIC_RULES.md`, plus one line in `~/.claude/CLAUDE.md`.
+3. When Petr confirms a `(derived)` rule, replace the mark with `(Petr, date)`. When Petr rejects it, delete the rule.
+
+## Move to another computer
+
+Copy the whole `# AI` folder, then link the old path, which scripts and notes still use. `~/.claude/kicad` must not
+exist yet:
+
+```bash
+ln -s "/path/to/# AI/kicad" ~/.claude/kicad
+```
+
+The folder is in iCloud. Set "Keep Downloaded" on it in Finder, otherwise macOS may offload the files and they will be
+missing offline.
