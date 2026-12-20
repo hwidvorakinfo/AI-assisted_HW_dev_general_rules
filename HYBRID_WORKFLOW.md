@@ -48,6 +48,10 @@ Petr as a rule.
 
 ## 5. Start and end of a session
 
+- **New project, before its first check or baseline:** run `tools/tool_versions.py` and update what it reports
+  (`TOOLS_UPDATE.md`), then record the tool versions in `SESSION_NOTES.md`. Not again until the next project.
+  `(Petr, 2026-12-20)`
+
 - **Start:** read `SESSION_NOTES.md`, then `git log` and `git status` to see what Petr changed since. `(derived)`
 - **End:** record the state per sheet, dated decisions and open questions in `SESSION_NOTES.md`. `(derived)`
 - **Mark a TODO item `[x]` only when it is done and verified.** `(derived)`

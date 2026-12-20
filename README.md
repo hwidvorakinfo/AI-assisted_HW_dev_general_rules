@@ -14,6 +14,7 @@ push).
 | draw, generate or patch a schematic | `kicad/SCHEMATIC_RULES.md` |
 | choose a part, create a symbol or footprint | `PARTS_AND_LIBRARIES.md` |
 | reuse a reference design or someone else's design | `REFERENCE_DESIGNS.md` |
+| update a tool or check for newer versions (KiCad, KRT, Fill Resistance, kicad-happy, kisi, iBOM, ngspice) | `TOOLS_UPDATE.md` |
 | order boards or hand data to a customer | Petr's checklist in `~/Documents/Claudespace/AI Chief/🔴 Požadavky na schéma a DPS před výrobou/` (kept there, not copied) |
 
 `kicad/` also holds the scripts that check or fix the schematic rules. Their usage is in `SCHEMATIC_RULES.md`.
