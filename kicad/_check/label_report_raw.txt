@@ -1,0 +1,69 @@
+Files scanned: 603
+
+=== Totals ===
+  label: 12226
+  global_label: 3674
+  hierarchical_label: 780
+  sheet pins (hierarchical sheet block pins): 888
+
+=== Where used: net-name classification (label vs global_label vs hierarchical_label) ===
+  label (n=12226):
+    signal: 11770 (96%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Aisler/Aisler_MCP/demo/rev5_gnd_zone/BQ41Z50_V03.kicad_sch', '4P'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Aisler/Aisler_MCP/demo/rev5_gnd_zone/BQ41Z50_V03.kicad_sch', 'GPIO3'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Aisler/Aisler_MCP/demo/rev5_gnd_zone/BQ41Z50_V03.kicad_sch', 'GPIO1')]
+    power: 456 (4%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/Agriculture_smart_switch.kicad_sch', '5V_USB'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/Agriculture_smart_switch.kicad_sch', '5V_USB'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Envisions/LAN_LOCK_V2.0/LAN_LOCK_V2.0.kicad_sch', '24VDC_ENABLE')]
+  global_label (n=3674):
+    signal: 3447 (94%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/sheet_3_Monolithic Switching Regulation.kicad_sch', 'VMODEM'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/sheet_6_Radio Broadcasting.kicad_sch', 'VMODEM'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Elektor/Webinar_2026-12/WEBINAR/WEBINAR.kicad_sch', 'HDMI1_D2_N')]
+    power: 227 (6%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Kruu/iPad_dongle/KRUU_RPIPAD_V01/PD_CORE.kicad_sch', '3V3_RPi'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Kruu/iPad_dongle/KRUU_RPIPAD_V01/PORTS.kicad_sch', '3V3_RPi'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Kruu/iPad_dongle/KRUU_RPIPAD_V01/PORTS.kicad_sch', '3V3_RPi')]
+  hierarchical_label (n=780):
+    signal: 762 (98%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/CERN/Projects/EDA-03613-V5-0_project/fmc.kicad_sch', 'STB_I'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/CERN/Projects/EDA-03613-V5-0_project/fmc.kicad_sch', 'VAR3_ACC'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/CERN/Projects/EDA-03613-V5-0_project/fmc.kicad_sch', 'NF_JC_TDI')]
+    power: 18 (2%)  e.g. [('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/sheet_5_Peripheral Expansion Connector.kicad_sch', '5V_USB'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/sheet_7_USB Connector.kicad_sch', '5V_USB'), ('/Users/daymoon/Library/Mobile Documents/com~apple~CloudDocs/Data/Design/Celus/Blues_agriculture_switch/Agriculture_smart_switch/sheet_6_Radio Broadcasting.kicad_sch', '5V_USB')]
+
+=== Alignment: (justify, shape, fields_autoplaced) per (kind, rotation) ===
+  global_label @ 0 (n=1338):
+    ('left', 'input', True): 683 (51%)
+    ('left', 'output', True): 323 (24%)
+    ('left', 'bidirectional', False): 149 (11%)
+    ('left', 'input', False): 99 (7%)
+    ('left', 'bidirectional', True): 84 (6%)
+  global_label @ 90 (n=164):
+    ('left', 'input', True): 151 (92%)
+    ('left', 'output', True): 11 (7%)
+    ('left', 'bidirectional', True): 2 (1%)
+  global_label @ 180 (n=2094):
+    ('right', 'input', True): 1172 (56%)
+    ('right', 'bidirectional', False): 311 (15%)
+    ('right', 'output', True): 239 (11%)
+    ('right', 'input', False): 227 (11%)
+    ('right', 'bidirectional', True): 143 (7%)
+    ('right', 'output', False): 2 (0%)
+  global_label @ 270 (n=78):
+    ('right', 'input', True): 64 (82%)
+    ('right', 'output', True): 8 (10%)
+    ('right', 'bidirectional', True): 5 (6%)
+    ('right', 'passive', True): 1 (1%)
+  hierarchical_label @ 0 (n=438):
+    ('left', 'output', False): 211 (48%)
+    ('left', 'input', False): 131 (30%)
+    ('left', 'bidirectional', False): 37 (8%)
+    ('left', 'output', True): 26 (6%)
+    ('left', 'input', True): 22 (5%)
+    ('left', 'bidirectional', True): 10 (2%)
+  hierarchical_label @ 180 (n=336):
+    ('right', 'input', False): 146 (43%)
+    ('right', 'output', False): 68 (20%)
+    ('right', 'bidirectional', False): 39 (12%)
+    ('right', 'input', True): 32 (10%)
+    ('right', 'output', True): 26 (8%)
+    ('right', 'passive', False): 21 (6%)
+  label @ 0 (n=6822):
+    ('left bottom', None, False): 6136 (90%)
+    ('left bottom', None, True): 647 (9%)
+    ('default', None, False): 39 (1%)
+  label @ 90 (n=197):
+    ('left bottom', None, False): 188 (95%)
+    ('left bottom', None, True): 9 (5%)
+  label @ 180 (n=4084):
+    ('right bottom', None, False): 3622 (89%)
+    ('right bottom', None, True): 462 (11%)
+  label @ 270 (n=1123):
+    ('right bottom', None, False): 1096 (98%)
+    ('right bottom', None, True): 27 (2%)

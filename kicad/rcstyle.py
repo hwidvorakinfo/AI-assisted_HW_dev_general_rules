@@ -1,8 +1,13 @@
-"""Petr's R/C/L field style - GLOBAL convention for all his KiCad schematics.
+"""Petr's R/C/L/K/U field style - GLOBAL convention for all his KiCad schematics.
 
 Source: Kruu PD_PROG templates (2026-11-16, R1 = horizontal R), confirmed by Petr 2026-11-20 (AM6442_V01):
 "Use the 16 November (Kruu) convention and save it globally".
 Every R/C shows Reference, Value and Size (0.635 mm). Offsets are from the symbol origin, mm.
+
+K (relay, rotation 0) and U (IC, rotation 90 only) added from mining the 2026 customer corpus
+(96% / 81% agreement, see `_check/STYLE_MINING_REPORT.md`), confirmed by Petr 2026-12-20.
+U at rotation 0 stayed too scattered to add (ICs get nudged for pin collisions more than passives) -
+left out on purpose, not an oversight.
 
 Usage:  python3 ~/.claude/kicad/rcstyle.py sheet.kicad_sch [...]   (text patch of field positions only)
         or import STYLE / restyle_file() from generators.
@@ -28,15 +33,22 @@ STYLE['L'] = {90: {'Reference': (0, -3.81, 90, 1.27, None), 'Value': (0, -1.778,
                    'Size': (0.254, 1.016, 90, 0.635, None)}}
 STYLE['R'][270] = STYLE['R'][90]
 STYLE['R'][180] = STYLE['R'][0]
+STYLE['K'] = {0: {'Reference': (16.51, -1.27, 0, 1.27, 'left'), 'Value': (16.51, 1.27, 0, 1.27, 'left')}}
+STYLE['U'] = {90: {'Reference': (1.778, -2.286, 90, 1.27, 'left'), 'Value': (7.62, 2.54, 90, 1.27, 'left')}}
 
 def kind(libid, blk=''):
     if libid.startswith('!rezistory'): return 'R'
     if libid.startswith('!kondenzatory'): return 'C'
     if libid.startswith('!tlumivky'): return 'L'
-    # project-library passives (e.g. AM6442:56k2): decide by the reference designator and a 2-pin body
     m = re.search(r'\(property "Reference" "([A-Z]+)', blk)
-    if m and m.group(1) in ('R', 'C', 'L') and len(re.findall(r'\n\t\t\(pin "', blk)) == 2:
-        return m.group(1)
+    if not m: return None
+    letters = m.group(1)
+    # project-library passives (e.g. AM6442:56k2): decide by the reference designator and a 2-pin body
+    if letters in ('R', 'C', 'L') and len(re.findall(r'\n\t\t\(pin "', blk)) == 2:
+        return letters
+    # K (relay) and U (IC): no shared library prefix, reference letter is enough (see STYLE_MINING_REPORT.md)
+    if letters in ('K', 'U'):
+        return letters
     return None
 
 def field(name, value, x, y, spec, hidden=False):

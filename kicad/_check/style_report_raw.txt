@@ -1,0 +1,488 @@
+# Mined 603 .kicad_sch files from 191 project dirs
+
+## 1. Field offsets per component kind + rotation
+
+Only kinds with >=5 occurrences and a dominant (>=70%) offset shown as a candidate;
+others listed as low-confidence / too scattered.
+
+
+### B @ rotation 0
+- Datasheet: dx=0.0 dy=8.89 angle=0 justify=left hidden=True  (67% of 6, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=24.892 angle=0 justify=left hidden=True  (67% of 6, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-2.54 angle=0 justify=default hidden=False  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=4.318 angle=0 justify=left hidden=True  (67% of 6, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### BT @ rotation 0
+- Datasheet: dx=0.635 dy=8.255 angle=0 justify=left hidden=True  (53% of 30, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=-8.89 dy=3.81 angle=0 justify=default hidden=True  (53% of 30, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-3.302 dy=0.0 angle=0 justify=default hidden=False  (53% of 30, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.635 dy=6.35 angle=0 justify=left hidden=True  (53% of 30, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### C @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 3207, 25 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (95% of 3207, 28 distinct values seen)
+- Reference: dx=0.254 dy=-1.645 angle=0 justify=left hidden=False  (22% of 3207, 173 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.254 dy=1.276 angle=0 justify=left hidden=False  (44% of 2773, 51 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.54 dy=5.213 angle=90 justify=left hidden=False  (11% of 3207, 268 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### C @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (86% of 208, 4 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (74% of 208, 6 distinct values seen)
+- Reference: dx=-2.026 dy=1.27 angle=90 justify=default hidden=False  (24% of 208, 52 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=-2.026 dy=-1.016 angle=90 justify=default hidden=False  (39% of 125, 10 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.006 dy=-2.54 angle=90 justify=default hidden=True  (24% of 208, 50 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### C @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (98% of 188, 3 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (95% of 188, 4 distinct values seen)
+- Reference: dx=1.524 dy=-1.892 angle=0 justify=right hidden=False  (32% of 188, 28 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=1.524 dy=1.27 angle=0 justify=default hidden=False  (39% of 18, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.524 dy=1.156 angle=0 justify=right hidden=False  (32% of 188, 26 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### C @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (82% of 162, 3 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (75% of 162, 5 distinct values seen)
+- Reference: dx=2.026 dy=-1.27 angle=90 justify=default hidden=False  (30% of 162, 29 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=2.026 dy=1.016 angle=90 justify=default hidden=False  (45% of 108, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-0.006 dy=2.54 angle=90 justify=default hidden=True  (30% of 162, 21 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### CN @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 9, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 9, 1 distinct values seen)
+- Reference: dx=0.0 dy=0.0 angle=90 justify=right hidden=False  (89% of 9, 2 distinct values seen)
+- Value: dx=0.0 dy=15.24 angle=90 justify=right hidden=True  (22% of 9, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### D @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (76% of 651, 10 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (78% of 651, 13 distinct values seen)
+- Reference: dx=0.33 dy=-3.048 angle=0 justify=default hidden=False  (59% of 651, 60 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.6 dy=-3.81 angle=0 justify=default hidden=True  (59% of 651, 68 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### D @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (84% of 1211, 6 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (84% of 1211, 7 distinct values seen)
+- Reference: dx=3.81 dy=0.33 angle=90 justify=right hidden=False  (44% of 1211, 84 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=3.81 dy=2.87 angle=90 justify=right hidden=False  (43% of 1211, 91 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### D @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (67% of 161, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (65% of 161, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.33 dy=-3.81 angle=0 justify=right hidden=False  (45% of 161, 18 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.87 dy=-3.81 angle=90 justify=right hidden=True  (20% of 161, 27 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### D @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=90 justify=default hidden=True  (81% of 351, 7 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=90 justify=default hidden=True  (81% of 351, 8 distinct values seen)
+- Reference: dx=1.016 dy=-5.334 angle=0 justify=left hidden=False  (43% of 351, 48 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.032 dy=-4.064 angle=0 justify=left hidden=False  (67% of 351, 50 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### F @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 13, 1 distinct values seen)
+- Footprint: dx=-1.27 dy=5.08 angle=0 justify=left hidden=True  (46% of 13, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-5.08 angle=0 justify=default hidden=False  (23% of 13, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-2.54 angle=0 justify=default hidden=False  (23% of 13, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### F @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 9, 1 distinct values seen)
+- Footprint: dx=5.08 dy=-1.27 angle=0 justify=left hidden=True  (89% of 9, 2 distinct values seen)
+- Reference: dx=0.0 dy=-5.08 angle=90 justify=default hidden=False  (22% of 9, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-2.54 angle=90 justify=default hidden=False  (22% of 9, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### FB @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 13, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (85% of 13, 2 distinct values seen)
+- Reference: dx=1.27 dy=0.0 angle=0 justify=left hidden=False  (54% of 13, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.54 dy=6.35 angle=90 justify=left hidden=False  (54% of 13, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### FB @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (97% of 29, 2 distinct values seen)
+- Footprint: dx=0.0 dy=1.778 angle=90 justify=default hidden=True  (93% of 29, 3 distinct values seen)
+- Reference: dx=-0.038 dy=-6.35 angle=90 justify=default hidden=False  (41% of 29, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-0.038 dy=-3.81 angle=90 justify=default hidden=False  (34% of 29, 12 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### FID @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 14, 1 distinct values seen)
+- Footprint: dx=0.0 dy=4.445 angle=0 justify=default hidden=True  (57% of 14, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=2.54 dy=-0.0 angle=0 justify=left hidden=False  (57% of 14, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=2.54 angle=0 justify=default hidden=True  (57% of 14, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### FL @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 69, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (55% of 69, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-4.432 angle=0 justify=left hidden=False  (28% of 69, 11 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=10.668 dy=-3.556 angle=0 justify=default hidden=False  (25% of 69, 13 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### FTG @ rotation 0
+- Datasheet: dx=0.0 dy=8.382 angle=0 justify=left hidden=True  (100% of 6, 1 distinct values seen)
+- Footprint: dx=0.0 dy=24.384 angle=0 justify=left hidden=True  (100% of 6, 1 distinct values seen)
+- Reference: dx=0.254 dy=-2.032 angle=0 justify=default hidden=False  (100% of 6, 1 distinct values seen)
+- Value: dx=0.0 dy=3.81 angle=0 justify=left hidden=True  (100% of 6, 1 distinct values seen)
+
+### H @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 535, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 535, 2 distinct values seen)
+- Reference: dx=2.54 dy=-2.54 angle=0 justify=left hidden=False  (60% of 535, 19 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.54 dy=-0.0 angle=0 justify=left hidden=False  (59% of 535, 27 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### H @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (64% of 11, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (64% of 11, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=1.778 dy=-1.27 angle=90 justify=default hidden=False  (27% of 11, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-6.35 dy=0.0 angle=90 justify=default hidden=False  (36% of 11, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### H @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (91% of 22, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (91% of 22, 2 distinct values seen)
+- Reference: dx=2.54 dy=-0.0 angle=0 justify=right hidden=False  (91% of 22, 2 distinct values seen)
+- Value: dx=2.54 dy=2.54 angle=0 justify=right hidden=False  (91% of 22, 2 distinct values seen)
+
+### H @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 14, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 14, 1 distinct values seen)
+- Reference: dx=1.524 dy=-2.794 angle=90 justify=default hidden=False  (57% of 14, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=7.366 dy=-0.254 angle=90 justify=default hidden=False  (57% of 14, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### IC @ rotation 0
+- Datasheet: dx=0.0 dy=17.018 angle=0 justify=left hidden=True  (57% of 14, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=35.306 angle=0 justify=left hidden=True  (57% of 14, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=16.662 dy=-4.191 angle=0 justify=default hidden=False  (29% of 14, 9 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=16.662 dy=-1.88 angle=0 justify=default hidden=False  (29% of 14, 9 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### J @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (90% of 963, 26 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (81% of 963, 35 distinct values seen)
+- Reference: dx=0.0 dy=-2.286 angle=0 justify=default hidden=False  (10% of 963, 195 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.54 dy=1.27 angle=0 justify=left hidden=False  (8% of 963, 204 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### J @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (79% of 255, 4 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (93% of 255, 5 distinct values seen)
+- Reference: dx=6.35 dy=0.0 angle=90 justify=default hidden=False  (17% of 255, 37 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-8.636 dy=1.524 angle=90 justify=default hidden=True  (17% of 255, 29 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### J @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 307, 4 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (96% of 307, 4 distinct values seen)
+- Reference: dx=0.0 dy=-5.334 angle=0 justify=default hidden=False  (49% of 307, 27 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.524 dy=8.636 angle=90 justify=default hidden=False  (36% of 307, 25 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### J @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (98% of 307, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (94% of 307, 4 distinct values seen)
+- Reference: dx=2.54 dy=0.0 angle=90 justify=default hidden=False  (45% of 307, 25 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-3.81 dy=0.0 angle=0 justify=default hidden=True  (45% of 307, 20 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### JP @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 6, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 6, 1 distinct values seen)
+- Reference: dx=0.0 dy=-2.54 angle=0 justify=default hidden=False  (33% of 6, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=2.286 angle=0 justify=default hidden=False  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### JP @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Reference: dx=0.508 dy=-2.54 angle=90 justify=right hidden=False  (86% of 7, 2 distinct values seen)
+- Value: dx=0.508 dy=2.54 angle=90 justify=right hidden=False  (86% of 7, 2 distinct values seen)
+
+### K @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 246, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 246, 2 distinct values seen)
+- Reference: dx=16.51 dy=-1.27 angle=0 justify=left hidden=False  (96% of 246, 3 distinct values seen)
+- Value: dx=16.51 dy=1.27 angle=0 justify=left hidden=False  (96% of 246, 3 distinct values seen)
+
+### L @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (92% of 13, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (92% of 13, 2 distinct values seen)
+- Reference: dx=2.54 dy=3.188 angle=0 justify=left hidden=False  (31% of 13, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.54 dy=5.728 angle=0 justify=left hidden=False  (31% of 13, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### L @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 83, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 83, 2 distinct values seen)
+- Reference: dx=0.0 dy=-2.54 angle=90 justify=default hidden=False  (30% of 83, 26 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.254 dy=1.016 angle=90 justify=default hidden=False  (43% of 37, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=1.27 angle=90 justify=default hidden=False  (24% of 83, 29 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### L @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Reference: dx=1.27 dy=-1.27 angle=0 justify=right hidden=False  (29% of 7, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.27 dy=1.27 angle=0 justify=right hidden=False  (29% of 7, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### LD @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (89% of 19, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (89% of 19, 2 distinct values seen)
+- Reference: dx=1.524 dy=0.648 angle=90 justify=left hidden=False  (32% of 19, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.524 dy=3.696 angle=90 justify=left hidden=False  (32% of 19, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### LED @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 50, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 50, 1 distinct values seen)
+- Reference: dx=0.241 dy=-2.794 angle=0 justify=default hidden=False  (48% of 50, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-0.013 dy=3.556 angle=0 justify=default hidden=False  (48% of 50, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### LED @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 88, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 88, 1 distinct values seen)
+- Reference: dx=1.6 dy=-6.35 angle=0 justify=default hidden=False  (43% of 88, 13 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.54 dy=2.54 angle=0 justify=default hidden=False  (25% of 88, 20 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### M @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 5, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 5, 1 distinct values seen)
+- Reference: dx=2.54 dy=-1.27 angle=0 justify=left hidden=False  (80% of 5, 2 distinct values seen)
+- Value: dx=2.54 dy=1.27 angle=0 justify=left hidden=False  (80% of 5, 2 distinct values seen)
+
+### M @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 5, 1 distinct values seen)
+- Footprint: dx=5.08 dy=-1.27 angle=0 justify=left hidden=True  (100% of 5, 1 distinct values seen)
+- Reference: dx=0.0 dy=-6.35 angle=90 justify=default hidden=False  (40% of 5, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-3.81 angle=90 justify=default hidden=False  (40% of 5, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### MODULE @ rotation 0
+- Datasheet: dx=-0.508 dy=1.27 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Footprint: dx=2.54 dy=2.286 angle=0 justify=default hidden=True  (100% of 7, 1 distinct values seen)
+- Reference: dx=0.0 dy=-72.39 angle=0 justify=default hidden=False  (57% of 7, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-69.85 angle=0 justify=default hidden=False  (57% of 7, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### P @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (91% of 23, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (91% of 23, 2 distinct values seen)
+- Reference: dx=-1.651 dy=-10.16 angle=0 justify=left hidden=False  (26% of 23, 9 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-1.651 dy=-7.62 angle=0 justify=left hidden=False  (26% of 23, 10 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Q @ rotation 0
+- Datasheet: dx=0.0 dy=-3.81 angle=0 justify=default hidden=True  (71% of 203, 8 distinct values seen)
+- Footprint: dx=2.54 dy=-10.16 angle=0 justify=default hidden=True  (60% of 203, 12 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=6.35 dy=-1.27 angle=0 justify=left hidden=False  (36% of 203, 42 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=6.35 dy=1.27 angle=0 justify=left hidden=False  (36% of 203, 48 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Q @ rotation 90
+- Datasheet: dx=-3.81 dy=0.0 angle=0 justify=default hidden=True  (44% of 16, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=-10.16 dy=-2.54 angle=0 justify=default hidden=True  (31% of 16, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-8.89 angle=90 justify=default hidden=False  (56% of 16, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-6.35 angle=90 justify=default hidden=False  (69% of 16, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Q @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=left hidden=True  (53% of 15, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=-5.08 dy=-1.905 angle=0 justify=left hidden=True  (80% of 15, 2 distinct values seen)
+- Reference: dx=1.778 dy=-5.842 angle=0 justify=left hidden=False  (53% of 15, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=5.588 dy=-4.064 angle=0 justify=left hidden=False  (53% of 15, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Q @ rotation 270
+- Datasheet: dx=3.81 dy=0.0 angle=0 justify=default hidden=True  (44% of 27, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=10.16 dy=2.54 angle=0 justify=default hidden=True  (26% of 27, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-8.89 angle=90 justify=default hidden=False  (67% of 27, 6 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=-6.35 angle=90 justify=default hidden=False  (63% of 27, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### R @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 2031, 14 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (69% of 2031, 23 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=1.016 dy=-1.397 angle=0 justify=left hidden=False  (15% of 2031, 176 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.0 dy=1.27 angle=90 justify=left hidden=False  (86% of 1838, 10 distinct values seen)
+- Value: dx=1.016 dy=1.143 angle=0 justify=left hidden=False  (16% of 2031, 157 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### R @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (98% of 1472, 5 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (63% of 1472, 12 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=-1.778 angle=90 justify=default hidden=False  (24% of 1472, 113 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.0 dy=0.0 angle=90 justify=default hidden=False  (95% of 1268, 4 distinct values seen)
+- Value: dx=0.0 dy=2.032 angle=90 justify=default hidden=False  (27% of 1472, 115 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### R @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (97% of 202, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (89% of 202, 6 distinct values seen)
+- Reference: dx=-10.16 dy=-6.972 angle=0 justify=right hidden=False  (28% of 202, 38 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.0 dy=0.0 angle=90 justify=default hidden=False  (91% of 34, 3 distinct values seen)
+- Value: dx=-10.16 dy=-4.432 angle=0 justify=right hidden=False  (23% of 202, 37 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### R @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (87% of 180, 7 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (62% of 180, 13 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-15.24 dy=0.648 angle=90 justify=left hidden=False  (12% of 180, 37 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.0 dy=0.0 angle=90 justify=default hidden=False  (86% of 79, 3 distinct values seen)
+- Value: dx=-1.778 dy=3.81 angle=0 justify=default hidden=True  (19% of 180, 37 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### RN @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 41, 1 distinct values seen)
+- Footprint: dx=6.985 dy=0.0 angle=90 justify=default hidden=True  (90% of 41, 2 distinct values seen)
+- Reference: dx=2.54 dy=-2.096 angle=0 justify=left hidden=False  (39% of 41, 12 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Size: dx=0.0 dy=2.095 angle=90 justify=left hidden=False  (34% of 41, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=2.54 dy=0.444 angle=0 justify=left hidden=False  (39% of 41, 13 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### RV @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 44, 1 distinct values seen)
+- Footprint: dx=-1.778 dy=0.0 angle=90 justify=default hidden=True  (98% of 44, 2 distinct values seen)
+- Reference: dx=-3.81 dy=-1.077 angle=0 justify=right hidden=False  (82% of 44, 7 distinct values seen)
+- Value: dx=12.192 dy=12.954 angle=0 justify=right hidden=False  (23% of 44, 17 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### S @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (98% of 50, 2 distinct values seen)
+- Footprint: dx=0.0 dy=-10.16 angle=0 justify=default hidden=True  (96% of 50, 3 distinct values seen)
+- Reference: dx=-3.607 dy=-3.048 angle=0 justify=default hidden=False  (50% of 50, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-0.051 dy=4.064 angle=0 justify=default hidden=False  (50% of 50, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### S @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 33, 1 distinct values seen)
+- Footprint: dx=-10.16 dy=0.0 angle=0 justify=default hidden=True  (100% of 33, 1 distinct values seen)
+- Reference: dx=3.81 dy=-1.219 angle=90 justify=right hidden=False  (18% of 33, 17 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=3.81 dy=1.321 angle=90 justify=right hidden=False  (21% of 33, 17 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### S @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 12, 1 distinct values seen)
+- Footprint: dx=10.16 dy=0.0 angle=0 justify=default hidden=True  (100% of 12, 1 distinct values seen)
+- Reference: dx=-3.81 dy=-1.181 angle=90 justify=right hidden=False  (75% of 12, 3 distinct values seen)
+- Value: dx=-3.81 dy=1.359 angle=90 justify=right hidden=False  (75% of 12, 3 distinct values seen)
+
+### SW @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (81% of 16, 3 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (81% of 16, 3 distinct values seen)
+- Reference: dx=-2.54 dy=-8.89 angle=0 justify=left hidden=False  (25% of 16, 9 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.54 dy=8.89 angle=0 justify=left hidden=False  (25% of 16, 9 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### SW @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (50% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (50% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=0.0 dy=0.0 angle=90 justify=right hidden=False  (33% of 6, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=10.16 angle=90 justify=right hidden=True  (33% of 6, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### TH @ rotation 0
+- Datasheet: dx=0.0 dy=-1.27 angle=0 justify=default hidden=True  (100% of 11, 1 distinct values seen)
+- Footprint: dx=0.0 dy=-1.27 angle=0 justify=default hidden=True  (100% of 11, 1 distinct values seen)
+- Reference: dx=0.508 dy=-3.747 angle=0 justify=left hidden=False  (73% of 11, 2 distinct values seen)
+- Value: dx=0.0 dy=1.841 angle=90 justify=left hidden=False  (73% of 11, 2 distinct values seen)
+
+### TP @ rotation 0
+- Datasheet: dx=5.08 dy=0.0 angle=0 justify=default hidden=True  (57% of 364, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=5.08 dy=0.0 angle=0 justify=default hidden=True  (57% of 364, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-1.27 dy=-5.08 angle=0 justify=left hidden=False  (9% of 364, 80 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.016 dy=-3.302 angle=0 justify=left hidden=False  (21% of 364, 71 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### TP @ rotation 90
+- Datasheet: dx=0.0 dy=-5.08 angle=0 justify=default hidden=True  (63% of 100, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=-5.08 angle=0 justify=default hidden=True  (63% of 100, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-18.796 dy=0.0 angle=90 justify=default hidden=False  (16% of 100, 35 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-10.16 dy=0.0 angle=90 justify=default hidden=False  (16% of 100, 35 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### TP @ rotation 180
+- Datasheet: dx=-5.08 dy=0.0 angle=0 justify=default hidden=True  (64% of 105, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=-5.08 dy=0.0 angle=0 justify=default hidden=True  (64% of 105, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-1.27 dy=5.588 angle=0 justify=right hidden=False  (15% of 105, 23 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.286 dy=7.874 angle=0 justify=right hidden=False  (10% of 105, 32 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### TP @ rotation 270
+- Datasheet: dx=0.0 dy=5.08 angle=0 justify=default hidden=True  (64% of 166, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=5.08 angle=0 justify=default hidden=True  (64% of 166, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=4.572 dy=-0.0 angle=90 justify=left hidden=False  (21% of 166, 28 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=5.08 dy=1.27 angle=90 justify=left hidden=True  (13% of 166, 32 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### U @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (62% of 1269, 95 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (33% of 1269, 110 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=2.159 dy=-2.54 angle=0 justify=default hidden=False  (12% of 1269, 280 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.635 dy=-5.08 angle=0 justify=default hidden=True  (24% of 1269, 336 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### U @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (99% of 186, 2 distinct values seen)
+- Footprint: dx=0.0 dy=-6.35 angle=0 justify=default hidden=True  (81% of 186, 3 distinct values seen)
+- Reference: dx=1.778 dy=-2.286 angle=90 justify=left hidden=False  (81% of 186, 12 distinct values seen)
+- Value: dx=7.62 dy=2.54 angle=90 justify=left hidden=False  (81% of 186, 17 distinct values seen)
+
+### U @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 5, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 5, 1 distinct values seen)
+- Reference: dx=4.318 dy=-8.636 angle=0 justify=default hidden=False  (80% of 5, 2 distinct values seen)
+- Value: dx=9.398 dy=-6.858 angle=0 justify=default hidden=False  (80% of 5, 2 distinct values seen)
+
+### U @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 9, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (56% of 9, 2 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=3.81 dy=-2.286 angle=90 justify=right hidden=False  (44% of 9, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-2.54 dy=-14.478 angle=0 justify=right hidden=False  (44% of 9, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### X @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (95% of 41, 3 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (95% of 41, 3 distinct values seen)
+- Reference: dx=0.0 dy=2.54 angle=0 justify=default hidden=False  (10% of 41, 21 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (15% of 41, 14 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### X @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 43, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 43, 1 distinct values seen)
+- Reference: dx=-1.27 dy=-6.35 angle=90 justify=default hidden=False  (74% of 43, 5 distinct values seen)
+- Value: dx=-1.27 dy=-3.81 angle=90 justify=default hidden=False  (74% of 43, 5 distinct values seen)
+
+### X @ rotation 180
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 10, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 10, 1 distinct values seen)
+- Reference: dx=-30.48 dy=0.0 angle=0 justify=default hidden=False  (40% of 10, 5 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=-14.732 dy=0.0 angle=0 justify=default hidden=False  (60% of 10, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### X @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Reference: dx=-2.794 dy=0.0 angle=90 justify=default hidden=False  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=9.398 dy=0.0 angle=90 justify=default hidden=False  (67% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Y @ rotation 0
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (85% of 26, 2 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (85% of 26, 2 distinct values seen)
+- Reference: dx=0.0 dy=-5.588 angle=0 justify=default hidden=False  (38% of 26, 8 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=0.254 dy=-3.81 angle=0 justify=default hidden=False  (50% of 26, 7 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Y @ rotation 90
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 6, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 6, 1 distinct values seen)
+- Reference: dx=6.604 dy=-10.528 angle=90 justify=right hidden=False  (33% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=6.604 dy=-7.48 angle=90 justify=right hidden=False  (33% of 6, 3 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+### Y @ rotation 270
+- Datasheet: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 8, 1 distinct values seen)
+- Footprint: dx=0.0 dy=0.0 angle=0 justify=default hidden=True  (100% of 8, 1 distinct values seen)
+- Reference: dx=1.27 dy=-3.81 angle=90 justify=left hidden=False  (62% of 8, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+- Value: dx=1.27 dy=3.81 angle=90 justify=left hidden=False  (62% of 8, 4 distinct values seen)  [LOW CONFIDENCE: scattered]
+
+
+## 2. Repeated-group pitch (bank spacing) per kind
+
+- BT (n=30 placements): most common spacing(s) mm: 2.54mm x10, 16.51mm x1
+- C (n=3765 placements): most common spacing(s) mm: 8.89mm x439, 7.62mm x418, 5.08mm x343, 2.54mm x303, 3.81mm x301
+- CN (n=12 placements): most common spacing(s) mm: 22.86mm x1
+- D (n=2374 placements): most common spacing(s) mm: 8.89mm x233, 10.16mm x222, 6.35mm x157, 7.62mm x149, 5.08mm x143
+- F (n=22 placements): most common spacing(s) mm: 7.62mm x2, 10.16mm x1, 15.24mm x1, 12.7mm x1, 2.54mm x1
+- FB (n=42 placements): most common spacing(s) mm: 7.62mm x4, 2.54mm x1, 21.59mm x1
+- FID (n=14 placements): most common spacing(s) mm: 15.24mm x3, 13.97mm x3, 20.32mm x2, 17.78mm x2, 5.08mm x1
+- FL (n=72 placements): most common spacing(s) mm: 5.08mm x8, 22.86mm x8, 26.67mm x8, 20.32mm x7, 10.16mm x2
+- H (n=582 placements): most common spacing(s) mm: 13.97mm x122, 8.89mm x48, 1.27mm x47, 12.7mm x40, 10.16mm x35
+- J (n=1832 placements): most common spacing(s) mm: 2.54mm x197, 8.89mm x176, 3.81mm x117, 6.35mm x111, 5.08mm x92
+- JP (n=18 placements): most common spacing(s) mm: 7.62mm x4, 25.4mm x1, 3.81mm x1
+- K (n=246 placements): most common spacing(s) mm: 26.67mm x36, 27.94mm x4, 2.54mm x3, 5.08mm x1, 16.51mm x1
+- L (n=104 placements): most common spacing(s) mm: 12.7mm x5, 20.32mm x4, 15.24mm x4, 2.54mm x2, 13.97mm x2
+- LD (n=23 placements): most common spacing(s) mm: 22.86mm x3, 25.4mm x3, 27.94mm x2, 20.32mm x1, 10.16mm x1
+- LED (n=138 placements): most common spacing(s) mm: 13.97mm x28, 3.81mm x10, 12.7mm x7, 2.54mm x7, 16.51mm x5
+- M (n=10 placements): most common spacing(s) mm: 12.7mm x3, 15.24mm x1
+- Q (n=261 placements): most common spacing(s) mm: 15.24mm x10, 26.67mm x10, 6.35mm x7, 5.08mm x7, 2.54mm x6
+- R (n=3885 placements): most common spacing(s) mm: 2.54mm x709, 1.27mm x475, 5.08mm x377, 7.62mm x372, 6.35mm x355
+- RN (n=41 placements): most common spacing(s) mm: 16.51mm x13, 17.78mm x12, 10.16mm x2, 11.43mm x2
+- RV (n=44 placements): most common spacing(s) mm: 5.08mm x2, 19.05mm x1, 2.54mm x1, 26.67mm x1, 22.86mm x1
+- S (n=95 placements): most common spacing(s) mm: 13.97mm x20, 11.43mm x19, 27.94mm x4, 3.81mm x3, 7.62mm x1
+- SW (n=25 placements): most common spacing(s) mm: 20.32mm x3, 25.4mm x2, 22.86mm x1, 29.21mm x1
+- TH (n=12 placements): most common spacing(s) mm: 5.08mm x3
+- TP (n=735 placements): most common spacing(s) mm: 2.54mm x124, 5.08mm x47, 7.62mm x44, 10.16mm x34, 6.35mm x33
+- U (n=1469 placements): most common spacing(s) mm: 15.24mm x113, 1.27mm x60, 11.43mm x52, 6.35mm x51, 3.81mm x49
+- X (n=100 placements): most common spacing(s) mm: 3.81mm x19, 5.08mm x5, 27.94mm x5, 26.67mm x3, 10.16mm x3
+- Y (n=40 placements): most common spacing(s) mm: 21.59mm x1, 27.94mm x1, 3.81mm x1
+
+
+## 3. Title-stamp text position per paper size (cross-check rule #4)
+
+- ? (n=121): top positions [((236.22, 25.523), 1), ((78.74, 15.58), 1), ((218.44, 203.54), 1)]  [NEW PAPER SIZE, no existing rule]
+- A2 (n=16): top positions [((529.59, 383.54), 6), ((528.828, 384.048), 4), ((529.082, 383.286), 3)]  [rule #4 says (528.33, 384.874)]
+- A3 (n=89): top positions [((354.076, 261.62), 8), ((353.568, 261.112), 5), ((354.33, 261.874), 5)]  [rule #4 says (354.33, 261.874)]
+- A4 (n=238): top positions [((230.632, 173.99), 17), ((231.14, 174.498), 17), ((230.886, 174.498), 9)]  [rule #4 says (231.14, 174.498)]
+
+
+## 4. Label / global_label rotation+justify distribution
+
+- label (n=11508): ('0', 'left')=6403, ('180', 'right')=3746, ('270', 'right')=1123, ('90', 'left')=197, ('0', 'default')=39
+- global_label (n=3295): ('180', 'right')=1845, ('0', 'left')=1215, ('90', 'left')=159, ('270', 'right')=76

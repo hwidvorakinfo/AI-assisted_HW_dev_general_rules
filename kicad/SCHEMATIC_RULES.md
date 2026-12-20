@@ -113,10 +113,70 @@ A connector shield is never tied straight to GND: it goes to GND through a 1 MΩ
 - Where a connector maker prescribes its own shield termination (e.g. an RJ45 magjack's chassis / Bob-Smith
   network), compare with this rule and ask Petr. `(derived)`
 
-## R/C/L fields (2026-11-16, confirmed 2026-11-20)
+## Rule #13 – crystal oscillator cluster (Petr, 2026-12-20)
+Crystal horizontal (rotation 0), right next to the IC's XTAL pins: one pin wire runs straight to the IC, the
+other rises above the crystal to the IC. Each load cap stands vertical (rotation 0) directly under its crystal
+pin – 6.35–8.89 mm to the side of the crystal centre, 2.54–5.08 mm below – its top pin is a junction on the
+crystal-pin wire. Case pins (2+4, tied) and both cap grounds end in GND right under the cluster (one shared bar
+or separate GND symbols, either is fine). An optional parallel 1M0 (seen on Ethernet PHY crystals only) sits
+horizontal, centred above the crystal, ~6.35 mm up. No net labels inside the cluster. A vertical-crystal variant
+is also seen and acceptable – this is the preferred layout, not the only one.
+Mined from the 2026 corpus (`kicad/_check/TRACK_B_MINING_REPORT.md`), 7 independent customers.
+
+## Rule #14 – indicator LED + resistor: one vertical column (Petr, 2026-12-20)
+A status LED and its series resistor sit in the same X column: rail/label enters at the top, return
+(GND/FET drain/GPIO) leaves at the bottom. Resistor goes below the LED (cathode side) by default. Several
+indicators side by side form a row of columns at a constant pitch. Horizontal drawing only for an LED built into
+a connector or PHY (e.g. RJ45 status LEDs).
+Mined from the 2026 corpus, 3 independent design families (`kicad/_check/TRACK_B_MINING_REPORT.md`).
+
+## Rule #15 – regulator feedback divider: vertical column under the Vout test point (Petr, 2026-12-20)
+A converter/LDO's FB divider is a vertical stack of resistors (rotation 0), hanging straight down from the
+output rail at the same x as the Vout test point, placed before the output caps. Top resistor connects straight
+up with no bend; bottom resistor (or a trimming pair) ends in its own GND. FB pin wire is plain: horizontal, at
+most one vertical jog to a junction at the midpoint; no net label unless the pin is far away, then a local label
+`FB` at both ends.
+Mined from the 2026 corpus, 3 independent customers (`kicad/_check/TRACK_B_MINING_REPORT.md`). A related habit
+(converter output → 0R → PWR_FLAG → rail symbol) was seen alongside this but is not yet confirmed as its own
+rule.
+
+## Rule #16 – power input: fuse, then TVS shunt (Petr, 2026-12-20)
+A power input enters from the left (connector or hierarchical label). The fuse sits horizontally in the rail.
+The TVS sits after the fuse as a vertical shunt from a T-junction on the rail – cathode to the rail, straight
+wire down to its own GND. Reference/Value sit to the right of the TVS body. Any reverse-polarity FET, filter or
+bulk cap follows further right. The fuse must come first (it limits what the TVS has to absorb during a
+sustained overvoltage).
+Mined from the 2026 corpus, 6 independent customers, 1 known counterexample in an older design
+(`kicad/_check/TRACK_B_MINING_REPORT.md`).
+
+## Rule #17 – unused connector pin: no-connect cross, never an "NC" label (Petr, 2026-12-20)
+An unused connector pin gets KiCad's no-connect cross exactly on the pin end – no stub wire, no label, and
+never a text net name like "NC"/"DNC". Used signal pins get a horizontal wire and a label; all the labels on one
+side of a connector end in a single vertical column. Ground pins on one side of a connector join through one
+wire to a single shared GND symbol; supply pins get power symbols, not text labels.
+Mined from the 2026 corpus, 3-4 independent customers (`kicad/_check/TRACK_B_MINING_REPORT.md`).
+
+## Rule #18 – sheet reading order: left to right, shunts hang down to a shared GND row (Petr, 2026-12-20)
+Every power/signal chain reads left to right: source on the left, output on the right. Shunt parts (caps,
+dividers, TVS, pull-downs) hang down off the main line, each with its own GND symbol, and all the GND symbols of
+one row sit at the same y. Labels leaving the sheet sit at the ends of the chain (input side on the left, output
+side on the right), not pinned to the sheet frame. Several converters on one sheet stack in rows, never columns.
+Mined from the 2026 corpus, 5 independent customers (`kicad/_check/TRACK_B_MINING_REPORT.md`).
+
+## R/C/L/K/U fields (2026-11-16, confirmed 2026-11-20; K/U added 2026-12-20)
 Every resistor, capacitor and inductor shows Reference, Value **and Size** (0.635 mm font). Positions come
 only from `~/.claude/kicad/rcstyle.py` (Kruu PD_PROG template); run it on a finished sheet:
 `python3 ~/.claude/kicad/rcstyle.py <sheet.kicad_sch>`.
+
+Extended after mining the 2026 customer corpus (192 projects, `kicad/_check/STYLE_MINING_REPORT.md`),
+confirmed by Petr 2026-12-20, each checked against a rendered example before confirming:
+- **K** (relay), rotation 0 only (no other rotation seen often enough to say): Reference at
+  (dx=16.51, dy=−1.27), Value at (dx=16.51, dy=+1.27), both angle 0, justify left, font 1.27 mm.
+  Example: `Mouser/RPI CM4S/CM4S_CORE_V01/RELAYS.kicad_sch`, K1.
+- **U** (IC), rotation 90 only (rotation 0 stays case-by-case — ICs get nudged for pin collisions
+  more than passives, no single default fits): Reference at (dx=1.778, dy=−2.286), Value at
+  (dx=7.62, dy=2.54), both angle 90, justify left, font 1.27 mm.
+  Example: `LMS/GB-B-E1010_V01/AIN.kicad_sch`, U30.
 
 ## Verification and patch tools (derived, AM6442_V01 2026-12-11)
 All in this folder, Python stdlib only, run with `python3 -I`:
@@ -136,6 +196,11 @@ All in this folder, Python stdlib only, run with `python3 -I`:
   reference; local labels for plain-text net names, even when the same name also exists as a global label on that
   sheet. The resulting ERC warning `same_local_global_label` is accepted – do not "fix" it. A local label whose
   counterpart is on a **different sheet** is a real break in connectivity – report it.
+- Hierarchical labels (Petr, 2026-12-20, from mining the 2026 corpus – `kicad/_check/LABEL_MINING_REPORT.md`):
+  used specifically for a parent→child sheet-pin boundary, paired with a real `(pin ...)` on the sheet block –
+  not an alternative way to write a global label for the same net. Almost never used for power nets (power goes
+  through a global label instead, per the rule above); 780 hierarchical labels against 888 sheet pins in the
+  corpus confirms the pairing is consistent, not incidental.
 - Every block of a large SoC/MCU gets its own schematic file, as a sub-sheet of one container sheet
   (Petr, 2026-11-27).
 - Text drawn in schematics is in English.
