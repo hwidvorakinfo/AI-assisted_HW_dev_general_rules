@@ -12,8 +12,8 @@ About 5 s and read-only. It reads the installed versions and the newest upstream
 no GitHub token. Exit code 1 means something shows `UPDATE` or `CHECK`, or there is a `NOTE` other than the KRT one.
 It also checks:
 - that the kisi plugin and the kisi CLI in `~/Tools/kisi` have the same version;
-- that no skill of kicad-happy or kisi is on besides the three Petr allowed (`spice`, `datasheets`, `kisi-prepare`).
-  A plugin update can add a new skill, and a new skill starts enabled. `(derived)`
+- that the kicad-happy and kisi plugins stay disabled in Claude Code. Their skills collide with Petr's own, and
+  `skillOverrides` does not affect plugin skills; `/hw-review` runs their scripts from the marketplace clones. `(derived)`
 
 **When to run it:** before every new project, while the project is still clean and its first checks (baselines,
 test runs) are about to be made `(Petr, 2026-12-20)`. Update what it reports at that moment, run the regression checks
@@ -37,8 +37,8 @@ the project's `SESSION_NOTES.md`. Never update in the middle of a running projec
 | **KiCad** (patch, e.g. 10.0.8 → 10.0.9) | Download the DMG from kicad.org and replace the app. | Re-run `~/krt/.venv/bin/python3 install_plugin.py`, because pip packages in KiCad's Python live inside the app bundle (AI_EE_WORKFLOW §14.1). Then run `/kicad-pdn-dc` on the Kruu example: the API must connect and the numbers must match. Then run `/kicad-mfg-export` on a small project and diff the file list. |
 | **KRT CLI** `~/krt` | Follow AI_EE_WORKFLOW §14.1: make a fresh clone, because the author force-pushes. Never update KRT through the KiCad Plugin and Content Manager. | Run old and new `check_connected`, `check_drc`, `check_assembly` and `check_mounting_holes` on a copy of CM4S_CORE_V02 and diff the outputs. `install_plugin.py` also copies the plugin into KiCad 6.0–8.0; delete those copies, because KRT does not support them. Check that every tool named in `KRT_RUNBOOK.md` and the krt-* skills still exists. |
 | **Fill Resistance** | Change `PIN=` in `~/.claude/skills/kicad-pdn-dc/scripts/setup.sh`, then run `setup.sh`. | Run on `examples/KRUU_RPIPAD_V01`. The numbers must match `_check/pdn_kisi-compare_2026-12-20/RESULT.md` (pdn-dc column) within ±0.2 mV. |
-| **kicad-happy** | `claude plugin marketplace update kicad-happy`, then `claude plugin update kicad-happy@kicad-happy`, then restart the session. | Run `tool_versions.py`: it must report no new skill that is ON. Run `/hw-review pcb` on `Mouser/BMI423_V01`: 11 findings, 2 known noise, SPICE 9/9 pass (2026-12-20). If rule IDs changed, update `summarize.py` and `~/.kicad-happy.json`. |
-| **kisi** (plugin **and** CLI together) | `claude plugin marketplace update kisi` and `claude plugin update kisi@kisi`, then download `kisi.html`, `kisi-advanced.html`, `kisi.mjs` and `kisi-docs.pdf` of the **same** version into `~/Tools/kisi/`. | Run `kisi power` with `_check/pdn_kisi-compare_2026-12-20/kisi/KRUU_RPIPAD_V01.kisi.json` on a copy of Kruu iPad. Compare with the kisi column of RESULT.md; for example, PD_VBUS_LV is 9.5 mV. |
+| **kicad-happy** | `claude plugin marketplace update kicad-happy`. This updates the clone that `/hw-review` runs; the plugin stays disabled. | Run `tool_versions.py`: the plugin must still be disabled. Run `/hw-review pcb` on `Mouser/BMI423_V01`: 11 findings, 2 known noise, SPICE 9/9 pass (2026-12-20). If rule IDs changed, update `summarize.py` and `~/.kicad-happy.json`. |
+| **kisi** (clone **and** CLI together) | `claude plugin marketplace update kisi` (the plugin stays disabled), then download `kisi.html`, `kisi-advanced.html`, `kisi.mjs` and `kisi-docs.pdf` of the **same** version into `~/Tools/kisi/`. | Run `kisi power` with `_check/pdn_kisi-compare_2026-12-20/kisi/KRUU_RPIPAD_V01.kisi.json` on a copy of Kruu iPad. Compare with the kisi column of RESULT.md; for example, PD_VBUS_LV is 9.5 mV. |
 | **InteractiveHtmlBom** | KiCad Plugin and Content Manager → Update. | Run `/kicad-mfg-export` on a small project; the iBOM must open. |
 | **ngspice** | `brew upgrade ngspice` | `/hw-review sch` on BMI423: SPICE 9/9 pass. |
 

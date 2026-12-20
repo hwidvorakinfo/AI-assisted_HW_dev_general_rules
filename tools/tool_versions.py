@@ -13,8 +13,9 @@ KICAD_APP = '/Applications/KiCad/KiCad.app'
 PCM = f'{HOME}/Library/Preferences/kicad/10.0/installed_packages.json'
 PLUGINS = f'{HOME}/.claude/plugins/installed_plugins.json'
 SETTINGS = f'{HOME}/.claude/settings.json'
-# skills of third-party plugins that Petr agreed to keep ON (2026-12-20); any other one must be "off"
-ALLOWED_ON = {'kicad-happy:spice', 'kicad-happy:datasheets', 'kisi:kisi-prepare'}
+MP = f'{HOME}/.claude/plugins/marketplaces'
+# plugins whose skills collide with Petr's own: kept DISABLED, their scripts run from the marketplace clone (2026-12-20)
+MUST_BE_DISABLED = ['kicad-happy@kicad-happy', 'kisi@kisi']
 
 
 def sh(*cmd, timeout=40):
@@ -48,9 +49,10 @@ def pcm(ident):
     return None
 
 
-def plugin(name):
+def clone_version(path):
+    """Version of the marketplace clone /hw-review actually runs (updated by `claude plugin marketplace update`)."""
     try:
-        return json.load(open(PLUGINS))['plugins'][name][0]['version']
+        return json.load(open(f'{MP}/{path}'))['version']
     except Exception:
         return None
 
@@ -94,8 +96,8 @@ TOOLS = [
     ('KiCad', kicad_version, 'https://gitlab.com/kicad/code/kicad.git', r'^(\d+\.\d+\.\d+)$', 'everything'),
     ('KRT CLI (~/krt)', lambda: git_tag(f'{HOME}/krt'), 'https://github.com/drandyhaas/KiCadRoutingTools.git', None, 'krt-* skills'),
     ('Fill Resistance (pin)', pin_fill_resistance, 'https://git.b4l.co.th/B4L/kicad-zone-resistance.git', None, '/kicad-pdn-dc'),
-    ('kicad-happy (plugin)', lambda: plugin('kicad-happy@kicad-happy'), 'https://github.com/aklofas/kicad-happy.git', None, '/hw-review'),
-    ('kisi (plugin)', lambda: plugin('kisi@kisi'), 'https://github.com/riehlies/kisi.git', None, '/hw-review, kisi-prepare'),
+    ('kicad-happy (clone)', lambda: clone_version('kicad-happy/.claude-plugin/plugin.json'), 'https://github.com/aklofas/kicad-happy.git', None, '/hw-review'),
+    ('kisi (clone)', lambda: clone_version('kisi/claude-plugin/.claude-plugin/plugin.json'), 'https://github.com/riehlies/kisi.git', None, '/hw-review, kisi-prepare'),
     ('kisi CLI (~/Tools/kisi)', kisi_cli, 'https://github.com/riehlies/kisi.git', None, '/hw-review'),
     ('InteractiveHtmlBom (PCM)', lambda: pcm('org.openscopeproject.InteractiveHtmlBom'), 'https://github.com/openscopeproject/InteractiveHtmlBom.git', None, '/kicad-mfg-export'),
 ]
@@ -127,22 +129,19 @@ def main():
                  'used_by': 'kicad-happy SPICE', 'note': ''})
 
     # consistency checks
-    pk, ck = plugin('kisi@kisi'), kisi_cli()
+    pk, ck = clone_version('kisi/claude-plugin/.claude-plugin/plugin.json'), kisi_cli()
     if pk and ck and pk != ck:
-        problems.append(f'kisi plugin {pk} != kisi CLI {ck}: update ~/Tools/kisi together with the plugin')
+        problems.append(f'kisi clone {pk} != kisi CLI {ck}: update ~/Tools/kisi together with the clone')
     krt_pcm = pcm('com.github.drandyhaas.kicadroutingtools')
     if krt_pcm:
         problems.append(f'KRT also registered in KiCad PCM ({krt_pcm}): never update it there (AI_EE_WORKFLOW §14.1)')
     try:
-        over = json.load(open(SETTINGS)).get('skillOverrides', {})
-        for plug, mp in (('kicad-happy', 'kicad-happy/skills'), ('kisi', 'kisi/claude-plugin/skills')):
-            d = f'{HOME}/.claude/plugins/marketplaces/{mp}'
-            for s in sorted(os.listdir(d)) if os.path.isdir(d) else []:
-                key = f'{plug}:{s}'
-                if os.path.exists(f'{d}/{s}/SKILL.md') and key not in ALLOWED_ON and over.get(key) != 'off':
-                    problems.append(f'skill {key} is ON (new after an update?) - turn it off in skillOverrides or allow it')
+        enabled = json.load(open(SETTINGS)).get('enabledPlugins', {})
+        for pl in MUST_BE_DISABLED:
+            if enabled.get(pl, False):
+                problems.append(f'plugin {pl} is ENABLED: its skills collide with Petr\'s own - `claude plugin disable {pl}`')
     except Exception as e:
-        problems.append(f'skill check failed: {e}')
+        problems.append(f'plugin check failed: {e}')
 
     if '--json' in sys.argv:
         print(json.dumps({'tools': rows, 'problems': problems}, indent=1))
