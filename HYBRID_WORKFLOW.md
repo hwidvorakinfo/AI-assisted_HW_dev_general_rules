@@ -63,5 +63,7 @@ All four checks, every time `(derived)`:
    re-layout or patch of an existing sheet: `sch_netsig.py` of old and new is identical apart from the planned
    changes (tools in `kicad/SCHEMATIC_RULES.md`). `(derived)`
 4. The sheet is rendered and looked at, against `kicad/SCHEMATIC_RULES.md`.
+5. When the whole schematic is done, before layout: `/hw-review` stage `sch` (circuit check and SPICE, kicad-happy);
+   its findings are read and triaged. Not on projects where the client forbids AI. `(Petr, 2026-12-20)`
 
 Say explicitly what was not verified.
