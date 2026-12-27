@@ -432,7 +432,7 @@
 !komunikatory;IN100-Q1-R;!ble !rf !bluetooth;;!ble !rf !bluetooth;BLE, ISM 2.4GHZ, MEDRADIO 2.36GHZ, BL
 !komunikatory;IP101GR;!ethernet !phy !lan;;!ethernet !phy !lan;Single Port 10/100 MII/RMII/TP/Fiber Fast Ethernet Transceiver
 !komunikatory;ISO1042-Q1;!can !aec-q100 !transceiver !automotive;;!can !aec-q100 !transceiver !automotive;Isolated CAN Transceiver, SOP-8
-!komunikatory;ISO1432BDWR;!tranceiver !rs-485 !rs485 !rs-422 !rs422 !transceiver;;!tranceiver !rs-485 !rs485 !rs-422 !rs422 !transceiver;Transceiver, RS-485/RS-422, Vcc1 1.71-5.5V, Vcc2 3-5.5V, SOIC-16W
+!komunikatory;ISO1432BDWR;!rs-485 !rs485 !rs-422 !rs422 !transceiver;;!rs-485 !rs485 !rs-422 !rs422 !transceiver;Transceiver, RS-485/RS-422, Vcc1 1.71-5.5V, Vcc2 3-5.5V, SOIC-16W
 !komunikatory;Iridium_9602;!iridium !sat !satellite !module;;!iridium !sat !satellite !module;Iridium 9602 Module
 !komunikatory;Iridium_9602_ANT;!mmcx !connector !coaxial;;!mmcx !connector !coaxial;CONN MMCX PLUG STR 50 OHM PCB
 !komunikatory;Iridium_9602_socket;!socket !connector !iridium;;!socket !connector !iridium;CONN RCPT 20POS 1.27 mm GOLD SMD
@@ -924,7 +924,7 @@
 !konektory;BLW820G_01x06;!connector !header !pin-header;;!connector !header !pin-header;BLW820G 1x6
 !konektory;BNC_RA;!bnc !coaxial !connector;;!bnc !coaxial !connector;BNC RA THT
 !konektory;BNC_edge;!bnc !coaxial !connector;;!bnc !coaxial !connector;BNC edge 112740-13
-!konektory;BOD_3MMx1.5MM;!bod !mechanical !pin;;!bod !mechanical !pin;kulaty otvor 3mm s 1.5 mm otvorem
+!konektory;BOD_3MMx1.5MM;!hole !mechanical !pin;;!hole !mechanical !pin;kulaty otvor 3mm s 1.5 mm otvorem
 !konektory;Barrel_PJ-002A;!barrel !2.1 !connector;;!barrel !2.1 !connector;DC Barrel Jack with an internal switch
 !konektory;Barrel_PJ-059AH;!barrel !2.1 !connector;;!barrel !2.1 !connector;DC Barrel Jack with an internal switch and a mounting pin
 !konektory;C96ABC;!euro !connector !din41612;;!euro !connector !din41612;Connector Europe, 96 contacts, ranges A,B,C
@@ -970,7 +970,7 @@
 !konektory;ETBM50020H401Z;!terminal !connector !screw;;!terminal !connector !screw;ETBM50020H401Z 2x 45° 5,00 mm
 !konektory;ETBM50030H401Z;!terminal !connector !screw;;!terminal !connector !screw;ETBM50020H401Z 3x 45° 5,00 mm
 !konektory;ETBM50060H401Z;!terminal !connector !screw;;!terminal !connector !screw;ETBM50020H401Z 6x 45° 5,00 mm
-!konektory;FCR684206T;!otj6 !koax !connector !coaxial;;!otj6 !koax !connector !coaxial;OPTICAL JACK TRANSMITTER OTJ-6
+!konektory;FCR684206T;!otj6 !connector !coaxial;;!otj6 !connector !coaxial;OPTICAL JACK TRANSMITTER OTJ-6
 !konektory;FFC_22P_0.5MM_RA_BOT;!ffc !zif !connector !fpc;;!ffc !zif !connector !fpc;FFC 22P 0.5 mm pitch, right-angle, bottom side contacts
 !konektory;FFC_24P_0.5MM_RA_BOT;!ffc !zif !connector !fpc;;!ffc !zif !connector !fpc;FFC 24P 0.5 mm pitch, right-angle, bottom side contacts
 !konektory;FFC_24P_0.5MM_RA_DUAL;!ffc !zif !connector !fpc;;!ffc !zif !connector !fpc;FFC 24P 0.5 mm pitch, right-angle, dual side contacts
@@ -1311,7 +1311,7 @@
 !krystaly;ABM8G-24.576MHZ-18-D2Y-T;!crystal !quartz !clock;;!crystal !quartz !clock;25,576 MHz, Three pin crystal, GND on pin 2+4
 !krystaly;ABS06-32.768KHZ-9-T;!crystal !32khz !rtc;;!crystal !32khz !rtc;32.768kHz 9pF ±20ppm SMD2012-2P
 !krystaly;AS-11.0592-18-EXT;!crystal !quartz !clock;;!crystal !quartz !clock;5 11.0592 MHz 18pF
-!krystaly;ASEK-32.768KHZ-L-R-T;!oscilator !oscillator !clock;;!oscilator !oscillator !clock;32.768 Hz, 3.3V, SMD 3225
+!krystaly;ASEK-32.768KHZ-L-R-T;!oscillator !clock;!crystal;!oscillator !clock !crystal;32.768 Hz, 3.3V, SMD 3225
 !krystaly;ATS080B-E;!crystal !quartz !clock;;!crystal !quartz !clock;8.0 MHz 18pF
 !krystaly;CM7V-T1A-32.768k;!crystal !32khz !rtc;;!crystal !32khz !rtc;Two pin crystal, CL = 9 pF, C0 = 1.2 pF
 !krystaly;CTS406_8MHz;!crystal !quartz !clock;;!crystal !quartz !clock;8 MHz, Pin1+3 crystal, Pin2+4 GND, 50ppm 6x3.5mm
@@ -1327,10 +1327,10 @@
 !krystaly;FP0600038;!crystal !quartz !clock;;!crystal !quartz !clock;6 MHz, Three pin crystal, GND on pin 2, 30ppm, 7x5mm
 !krystaly;FY2500117;!crystal !quartz !clock;;!crystal !quartz !clock;25 MHz, 18pF, shunt 5pF, 15ppm, Three pin crystal, GND on pin 2
 !krystaly;ICS871S1022EKLF;!pcie !clock !jitter;;!pcie !clock !jitter;Differential-to-0.7V Differential PCI ExpressTM Jitter Attenuator
-!krystaly;KC2520Z100;!oscilator !oscillator !clock;;!oscilator !oscillator !clock;100 MHz SMD 3225 (2.5mm × 2.0mm × 0.8mm) 15pF
-!krystaly;MCSJK-3N-12.00-3.3-50-B;!oscilator !oscillator !clock;;!oscilator !oscillator !clock;12 MHz SMD 3225 (3.2mm × 2.5mm × 1mm)
-!krystaly;MCSJK-3N-25.00-3.3-50-B;!oscilator !oscillator !clock;;!oscilator !oscillator !clock;25 MHz SMD 3225 (3.2mm × 2.5mm × 1mm)
-!krystaly;MCSJK-7U-40.00-12-10-60-B-10;!oscilator !oscillator !clock;;!oscilator !oscillator !clock;40 MHz SMD 3225 (3.2mm × 2.5mm × 1mm) 10ppm 12pF
+!krystaly;KC2520Z100;!oscillator !clock;!crystal;!oscillator !clock !crystal;100 MHz SMD 3225 (2.5mm × 2.0mm × 0.8mm) 15pF
+!krystaly;MCSJK-3N-12.00-3.3-50-B;!oscillator !clock;!crystal;!oscillator !clock !crystal;12 MHz SMD 3225 (3.2mm × 2.5mm × 1mm)
+!krystaly;MCSJK-3N-25.00-3.3-50-B;!oscillator !clock;!crystal;!oscillator !clock !crystal;25 MHz SMD 3225 (3.2mm × 2.5mm × 1mm)
+!krystaly;MCSJK-7U-40.00-12-10-60-B-10;!oscillator !clock;!crystal;!oscillator !clock !crystal;40 MHz SMD 3225 (3.2mm × 2.5mm × 1mm) 10ppm 12pF
 !krystaly;RH100-26.000;!crystal !quartz !clock;;!crystal !quartz !clock;26 MHz, 16pF, shunt 5pF, 10ppm, Three pin crystal, GND on pin 2
 !krystaly;SXT1149BA07-40.000M;!crystal !quartz !clock;;!crystal !quartz !clock;40.000MHZ 9 PF SMD 1.6x1.2 mm
 !krystaly;TSX-3225_24.0000M;!crystal !quartz !clock;;!crystal !quartz !clock;CRYSTAL 24.0000MHZ 9PF SMD
@@ -1381,7 +1381,7 @@
 !logika;4511;!bcd-to-7segment !cmos !decoder;;!bcd-to-7segment !cmos !decoder;CMOS, BCD-to-7segment, SOIC-16
 !logika;74AC17PWR;!schmitt !buffer !logic;;!schmitt !buffer !logic;Hex buffer, Schmitt stage, 2.0-6.0V
 !logika;74AHC1G14;!schmitt !inverter !gate;;!schmitt !inverter !gate;Single Schmitt NOT Gate, 2-5.5V, Low-Voltage CMOS
-!logika;74ALVC244_QFN;!hradlo !buffer !logic;;!hradlo !buffer !logic;8-bit Buffer/Line Driver 3-state
+!logika;74ALVC244_QFN;!buffer !logic;!driver;!buffer !logic !driver;8-bit Buffer/Line Driver 3-state
 !logika;74AXP4T245PWR;!buffer !translating !transceiver !level !translator;;!buffer !translating !transceiver !level !translator;4-Bit Dual-Supply Bus Transceiver, 0.9-5.5V, TSSOP-16
 !logika;74CB3Q3251;!mux !multiplexer !analog;;!mux !multiplexer !analog;1-OF-8 FET mux/demux 2.3-3.6V 5 Ohm per channes, 16-VQFN
 !logika;74CB3Q3345;!switch !bus !fet;;!switch !bus !fet;IC BUS SWITCH 8 X 1:1 20TSSOP
@@ -1393,9 +1393,9 @@
 !logika;74HC14DR;!schmitt !inverter !gate;;!schmitt !inverter !gate;Hex inverter, Schmitt stage, 2.0-6.0V
 !logika;74HC1G14;!schmitt !inverter !gate;;!schmitt !inverter !gate;SKO, HC logika, VCC = 2-5.5V
 !logika;74HC244PW;!3state !buffer !tri-state !tristate;;!3state !buffer !tri-state !tristate;8-bit Buffer/Line Driver 3-state, TSSOP-20
-!logika;74HC245_QFN;!hradlo !buffer !transceiver;;!hradlo !buffer !transceiver;Octal BUS Transceivers, 3-State, Vcc 2.0-6.0V
+!logika;74HC245_QFN;!buffer !transceiver;!bus;!buffer !transceiver !bus;Octal BUS Transceivers, 3-State, Vcc 2.0-6.0V
 !logika;74HC259BQ;!latch !logic !register;;!latch !logic !register;8-bit addressable latch, DHVQFN16
-!logika;74HC4051D;!multiplexor !mux !analog;;!multiplexor !mux !analog;8-channel analog multiplexer/demultiplexer, SOIC-16
+!logika;74HC4051D;!multiplexer !mux !analog;;!multiplexer !mux !analog;8-channel analog multiplexer/demultiplexer, SOIC-16
 !logika;74HC4052PW;!mux !multiplexer !analog;;!mux !multiplexer !analog;Dual Analog Multiplexer 4 to 1 line
 !logika;74HC4053PW;!mux !multiplexer !demux !demultiplexer !analog;;!mux !multiplexer !demux !demultiplexer !analog;Triple 2-channel analog multiplexer/demultiplexer, 2-10V, TSSOP-16
 !logika;74HC4515;!decoder !logic !demux;;!decoder !logic !demux;"4-to-16 line decoder/demultiplexer with input latches; inverting"
@@ -1403,14 +1403,14 @@
 !logika;74HC74PWR;!d-flip-flop !flip-flop !logic;;!d-flip-flop !flip-flop !logic;Dual D, Set & Reset, Vin 2-6V, TSSOP-14
 !logika;74HCS02-Q1;!nor !aec-q100 !gate !logic;;!nor !aec-q100 !gate !logic;Quad 2-input NOR gate, Schmitt, TSSOP-14
 !logika;74HCS08-Q1;!and !aec-q100 !gate !logic;;!and !aec-q100 !gate !logic;Quad And 2-input, Schmitt, TSSOP-14
-!logika;74HCS08DR;!and !schmit !gate;;!and !schmit !gate;Quad And 2-input, Schmitt, 2-6V, SOIC-14
+!logika;74HCS08DR;!and !schmitt !gate;;!and !schmitt !gate;Quad And 2-input, Schmitt, 2-6V, SOIC-14
 !logika;74HCS32-Q1;!or !schmitt !aec-q100 !gate;;!or !schmitt !aec-q100 !gate;Quad 2-input OR Schmitt, TSSOP-14
 !logika;74HCT00DR;!nand !gate !logic;;!nand !gate !logic;Quad 2-input NAND gate, Vin 4.5-5.5V, SOIC-14
 !logika;74HCT137;demux !decoder !logic !demux;;demux !decoder !logic !demux;IC DECODER/DEMUX 1X3:8 16SOIC
 !logika;74HCT137_DIP;!demux !decoder !logic;;!demux !decoder !logic;IC DECODER/DEMUX 1X3:8 16DIP
 !logika;74LVC06AT14;!schmitt !inverter !gate;;!schmitt !inverter !gate;Hex inverter, Schmitt stage, 1.65-5.5V
 !logika;74LVC125AT14;!tristate !buffer !logic;;!tristate !buffer !logic;Quad buffer 3-State outputs, 1,65-5,5V, TSSOP-14
-!logika;74LVC1G123DCUR;!monostable !mko !timer;;!monostable !mko !timer;Single Retrigerrable Monostabile Multivibrator, Vcc 1.65-5.5V, VSSOP-8
+!logika;74LVC1G123DCUR;!monostable !timer;!logic;!monostable !timer !logic;Single Retrigerrable Monostabile Multivibrator, Vcc 1.65-5.5V, VSSOP-8
 !logika;74LVC1G14;!schmitt !inverter !gate;;!schmitt !inverter !gate;Single Schmitt-Trigger Inverter, SOT-553
 !logika;74LVC1G14QDCK;!inverter !schmitt !lvc;;!inverter !schmitt !lvc;Single Schmitt Inverter Gate, Vcc 1.65-5.5V, SC-70-5
 !logika;74LVC1G17DCK3;!buffer !schmitt !lvc;;!buffer !schmitt !lvc;Single Schmitt Buffer Gate, Vcc 1.65-5.5V, SC-70-5
@@ -1604,8 +1604,8 @@
 !opamp_JLCPCB;SGM8521_C19968;!opamp !amplifier !analog;;!opamp !amplifier !analog;0.04 V/us 1 150kHz 2.1V ~ 5.5V 4.7μA SOT-23-5
 !opamp_JLCPCB;TL084_C8956;!opamp !amplifier !jfet;;!opamp !amplifier !jfet;1.4mA 13 V/us 4 3MHz J-FET 7V~36V,±3.5V~18V SOIC-14_150mil FET Input Amplifiers, C8956
 !ostatni;2450BM14G0011;!balun !rf !transformer;;!balun !rf !transformer;BALUN 2.4GHZ-2.5GHZ 0603
-!ostatni;746630200R;!spacer !stand-off !distancni !standoff;;!spacer !stand-off !distancni !standoff;WE 746630200R
-!ostatni;97730506332;!spacer !stand-off !distancni !standoff;;!spacer !stand-off !distancni !standoff;WE 97730506332
+!ostatni;746630200R;!spacer !stand-off !standoff;;!spacer !stand-off !standoff;WE 746630200R
+!ostatni;97730506332;!spacer !stand-off !standoff;;!spacer !stand-off !standoff;WE 97730506332
 !ostatni;AD734;!mult !div !analog !multiplier;;!mult !div !analog !multiplier;IC MULT/DIV 4-QUADRANT 14-DIP
 !ostatni;ADF4360-9;!pll !rf !vco;;!pll !rf !vco;Clock Generator PLL with Integrated VCO, 65-400 MHz
 !ostatni;AMM-2742-T-R;!microphone !audio !mems;;!microphone !audio !mems;Front port, analogue output, omnidir, Uin = 1,5-3,6V
@@ -1692,7 +1692,7 @@
 !ostatni;MIC1553;!timer !555 !oscillator;;!timer !555 !oscillator;"Astable/oscillator Timer, \""555\""-like, 2.7-18Vin, SOT-23-5"
 !ostatni;MLPF-WB55-01E3;!saw !filter !rf;;!saw !filter !rf;2.4GHz FILTER SAW MFLP
 !ostatni;MLX91221-50A;!hall !sensor !current;;!hall !sensor !current;±50A Bidirectional Hall Effect Linear Current Sensor, +3.3V supply, 25mV/A, SOIC-8
-!ostatni;MOC3063S;!optotriak !triac !zvs !optocoupler;;!optotriak !triac !zvs !optocoupler;ZVS Opto-Triac, Vdrm 600V, Ift 5mA, 6-SMD
+!ostatni;MOC3063S;!optotriac !triac !zvs !optocoupler;;!optotriac !triac !zvs !optocoupler;ZVS Opto-Triac, Vdrm 600V, Ift 5mA, 6-SMD
 !ostatni;MP000699;!micro !tactile !switch !button;;!micro !tactile !switch !button;Miniature 2.8mm × 1.95mm, side
 !ostatni;MX1B-L2NA;!cherry !switch !button;;!cherry !switch !button;MX LOW PROFILE RGB RED
 !ostatni;MX6C-K3NB_12;!cherry !switch !button;;!cherry !switch !button;MX6C LOW PROFILE
@@ -1717,14 +1717,14 @@
 !ostatni;PAT0816-C-4DB-T5;!attenuator !rf;;!attenuator !rf;0603 attenuator 50R 4dB
 !ostatni;PAT0816-C-6DB-T5;!attenuator !rf;;!attenuator !rf;0603 attenuator 50R 6dB
 !ostatni;PLP2-215;!light !light-pipe !led;;!light !light-pipe !led;LIGHT PIPE PNL MNT 5.5MM LONG
-!ostatni;PROP_NC_0402;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0402
-!ostatni;PROP_NC_0603;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0603
-!ostatni;PROP_NC_0805;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0805
-!ostatni;PROP_NC_1206;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 1206
-!ostatni;PROP_NO_0402;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0402
-!ostatni;PROP_NO_0603;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0603
-!ostatni;PROP_NO_0805;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 0805
-!ostatni;PROP_NO_1206;!prop !jumper !solder;;!prop !jumper !solder;Pajeci propojka 1206
+!ostatni;PROP_NC_0402;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0402
+!ostatni;PROP_NC_0603;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0603
+!ostatni;PROP_NC_0805;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0805
+!ostatni;PROP_NC_1206;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 1206
+!ostatni;PROP_NO_0402;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0402
+!ostatni;PROP_NO_0603;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0603
+!ostatni;PROP_NO_0805;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 0805
+!ostatni;PROP_NO_1206;!jumper !solder;!nettie;!jumper !solder !nettie;Pajeci propojka 1206
 !ostatni;PTS526_SK15;!tactile !microswitch !switch !button;;!tactile !microswitch !switch !button;Tactile Switch SPST-NO Top Actuated SMT
 !ostatni;PTS645;!micro !tactile !switch !button;;!micro !tactile !switch !button;THT TACT 6,5 X 4,5 MM
 !ostatni;PTS647;!micro !tactile !switch !button;;!micro !tactile !switch !button;SMD TACT 4.5 X 4.5, 3.8 MM H, 1.8N
@@ -1767,7 +1767,7 @@
 !ostatni;TS-3032-C7;!rtc !thermometer !temperature !sensor !i2c;;!rtc !thermometer !temperature !sensor !i2c;Temperature sensor RTC, I2C, VDD 1.3-5.5V
 !ostatni;TSHA2101CQ;!magnetic !switch !sensor;;!magnetic !switch !sensor;AMR Magnetic switch, 3.3-30V
 !ostatni;V2017B;!heatsink !to-220 !cooling;;!heatsink !to-220 !cooling;HEATSINK ANOD ALUM CPU
-!ostatni;VL120628H;!vibr !lra !motor !haptic;;!vibr !lra !motor !haptic;VIBRATION LRA MOTOR 2V LINEAR 1.
+!ostatni;VL120628H;!vibration !lra !motor !haptic;;!vibration !lra !motor !haptic;VIBRATION LRA MOTOR 2V LINEAR 1.
 !ostatni;WE_9775026360;!nut !spacer !standoff;;!nut !spacer !standoff;WA-SMSR SMT Steel Spacer Reverse with internal Thread M3
 !ostatni;spacer_Nylon_M3x10.00mm;!spacer !standoff !mechanical;;!spacer !standoff !mechanical;HEX STANDOFF M3 NYLON 10.0 mm
 !ostatni;spacer_Nylon_M3x11.00mm;!spacer !standoff !mechanical;;!spacer !standoff !mechanical;HEX STANDOFF M3 NYLON 11.0 mm
@@ -1780,7 +1780,7 @@
 !ostatni_JLCPCB;HFD4/5-SR;!relay !switch !coil;;!relay !switch !coil;Relay, monostable, switching current 1A/30V, 0.3/125VAC, 5V, Rcoil 178R, gull wing
 !ostatni_JLCPCB;HNB09A05_C96493;!buzzer !audio !piezo;;!buzzer !audio !piezo;85dB@5V,10cm Magnetic 5V 3000Hz Plugin,D=9mm, C96493
 !ostatni_JLCPCB;SKRPACE010_C139797;!micro !switch !button;;!micro !switch !button;PTS 810-compatible Series Microminiature SMT Top Actuated Microminiature SMT Top Actuated
-!ostatni_JLCPCB;SMTSO20100CTJ;!spacer !stand-off !distancni !standoff;;!spacer !stand-off !distancni !standoff;M2x10 mm stand-off/spacer
+!ostatni_JLCPCB;SMTSO20100CTJ;!spacer !stand-off !standoff;;!spacer !stand-off !standoff;M2x10 mm stand-off/spacer
 !ostatni_JLCPCB;TL3336AF160Q_C2979165;!tactile !microswitch !switch !button;;!tactile !microswitch !switch !button;Tactile Switch SPST-NO RA Actuated SMT
 !ostatni_JLCPCB;TPS645_C2828575;!micro !switch !button;;!micro !switch !button;6mm 4.3mm 12V Black 50mA Round Button Straight 6mm SPST C2828575
 !ostatni_JLCPCB;TS-1187A_C318884;!tactile !microswitch !switch !button;;!tactile !microswitch !switch !button;Tactile Switch SPST-NO Top Actuated SMT
@@ -1993,7 +1993,7 @@
 !rezistory;56R;!resistor !smd !chip;;!resistor !smd !chip;0603 56R 1%
 !rezistory;56k;!resistor !smd !chip;;!resistor !smd !chip;0603 56k 1%
 !rezistory;5M6;!resistor !smd !chip;;!resistor !smd !chip;0603 5M6 1%
-!rezistory;5k1;!resistor !smd !chip;;!resistor !smd !chip;0603 5k1 §%
+!rezistory;5k1;!resistor !smd !chip;;!resistor !smd !chip;0603 5k1 1%
 !rezistory;5k23;!resistor !smd !chip;;!resistor !smd !chip;0603 5k23
 !rezistory;5k6;!resistor !smd !chip;;!resistor !smd !chip;0603 5k6 1%
 !rezistory;60R4;!resistor !smd !chip;;!resistor !smd !chip;0603 60R4
@@ -2468,7 +2468,7 @@
 !rezistory_THT;10R_5W;!resistor !tht !axial;;!resistor !tht !axial;10R THT 5W
 !rezistory_THT;120R;!resistor !tht !axial;;!resistor !tht !axial;120R THT 1W
 !rezistory_THT;1M0_0.5W;!resistor !tht !axial;;!resistor !tht !axial;1M0 THT 0.5W
-!rezistory_THT;1R;!prop !resistor !tht;;!prop !resistor !tht;1R THT, 0,6W, 250V
+!rezistory_THT;1R;!jumper !resistor !tht;;!jumper !resistor !tht;1R THT, 0,6W, 250V
 !rezistory_THT;330R_0.25W;!resistor !tht !axial;;!resistor !tht !axial;330R THT 0.25W
 !rezistory_THT;50R;!resistor !tht !axial;;!resistor !tht !axial;50R THT 1W
 !rezistory_THT;51R_0.25W;!resistor !tht !axial;;!resistor !tht !axial;51R THT 0.25W
@@ -2599,17 +2599,17 @@
 !tlumivky;744878003_3u3_3.3A;!inductor !coupled !choke;;!inductor !coupled !choke;Coupled inductor
 !tlumivky;750315125;!transformer !flyback !power;;!transformer !flyback !power;MID-FLYLT Flyback Transformers for Linear Technology, 6:1, 40:1 uH
 !tlumivky;75n_0402_RF;!inductor !rf !coil;;!inductor !rf !coil;75nH 2.1R 135mA ceramic core, 3.5 GHz SRF 0402
-!tlumivky;760390015;!trafo !transformer !power;;!trafo !transformer !power;TRANSFORMER 475UH SMD 1:2.1
+!tlumivky;760390015;!transformer !power;!isolated;!transformer !power !isolated;TRANSFORMER 475UH SMD 1:2.1
 !tlumivky;8n2_0402;!inductor !rf !coil;;!inductor !rf !coil;8.2nH 550mA 0402
 !tlumivky;8u2_4A;!inductor !choke !power;;!inductor !choke !power;8.2 µH, 4 A, shielded, 7.5A, 7x7x3 mm
 !tlumivky;8u2_7A;!inductor !choke !power;;!inductor !choke !power;8.2 µH, 7 A, unshielded, 11 A, SDR2207, 22mm x 15mm x 7mm
 !tlumivky;8u2_8.3A;!inductor !choke !power;;!inductor !choke !power;8.2 µH, 8.3 A, shielded, 12 A, 11.5 mm x 10 mm x 4 mm
-!tlumivky;DA2304-ALD;!trafo !aec-q200 !transformer !power;;!trafo !aec-q200 !transformer !power;SMT Power Transformer 1:2.2, 3V3 -> 6V
+!tlumivky;DA2304-ALD;!aec-q200 !transformer !power;!isolated;!aec-q200 !transformer !power !isolated;SMT Power Transformer 1:2.2, 3V3 -> 6V
 !tlumivky;EDR-2609_custom;!transformer !flyback !power;;!transformer !flyback !power;EDR-2609 Transformer
 !tlumivky;HX5008NL;!mag !ethernet !transformer;;!mag !ethernet !transformer;1000BASE-T MAGNETICS MODULE
 !tlumivky;LAN1VSOPS16351C2;!mag !ethernet !transformer;;!mag !ethernet !transformer;100BASE-T MAGNETICS MODULE, PoE
 !tlumivky;L_744834101_1mH;!common-mode !inductor !choke;;!common-mode !inductor !choke;Coupled inductor with iron core, 10A, WE-CMBH
-!tlumivky;PM-DB2725EX;!transform !transformer !power;;!transform !transformer !power;Databus Interface Transformers, Low Profile Single/Dual
+!tlumivky;PM-DB2725EX;!transformer !power;!isolated;!transformer !power !isolated;Databus Interface Transformers, Low Profile Single/Dual
 !tlumivky;SM13117EL;!transformer !flyback !power;;!transformer !flyback !power;PoE 13W Flyback Transformer
 !tlumivky;USB3.2_60R;!common !common-mode !choke;;!common !common-mode !choke;CMC USB3.2 0.22A 2LN 60 OHM SMD
 !tlumivky_JLCPCB;10u_1.5A_C340393;!inductor !choke !power;;!inductor !choke !power;10 µH, 1.5 A, shielded, 4.0x4.0x3.0 mm
