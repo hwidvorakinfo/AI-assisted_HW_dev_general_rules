@@ -19,7 +19,7 @@ push).
 
 `kicad/` also holds the scripts that check or fix the schematic rules. Their usage is in `SCHEMATIC_RULES.md`.
 
-`kicad/footprints/` checks the texts in `daymoon.pretty` (name, Value, description, reference, SMD/THT type). After adding or editing footprints run `fp_audit.py -v` (read-only); `fp_propose.py` writes the proposal CSV, `fp_apply.py --write` applies the approved rows with KiCad closed.
+`kicad/footprints/` checks the texts in `daymoon.pretty` (name, Value, description, reference, SMD/THT type), that every 3D model file exists and that every symbol pin has a pad. After adding or editing footprints run `fp_audit.py -v` (read-only); `fp_propose.py` writes the proposal CSV, `fp_apply.py --write` applies the approved rows with KiCad closed.
 
 ## Connect a new project
 
